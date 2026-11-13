@@ -1,0 +1,10 @@
+i=0
+n=len(D)
+while i<n:
+ j=D.find("\n",i)
+ if j<0:
+  j=n
+ print(D[i:j])
+ if input()=="q":
+  break
+ i=j+1

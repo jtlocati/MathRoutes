@@ -88,6 +88,21 @@ while quit == False:
         print("Remember: a>0 and a!=1")
         input()
 
+    elif option == "6":
+        print("\nEXPONENTIAL DERIVATIVES")
+        print("e^x -> e^x")
+        input()
+        print("e^u -> e^u*u'")
+        input()
+        print("a^x -> a^x*ln(a)")
+        input()
+        print("a^u -> a^u*ln(a)*u'")
+        input()
+        print("EXAMPLE:")
+        print("2^(x^2) ->")
+        print("2x*2^(x^2)*ln(2)")
+        input()
+
 
     else:
         quit = True
