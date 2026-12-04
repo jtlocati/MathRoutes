@@ -3,7 +3,7 @@ def clear():
         print("")
 cont = True
 while cont:
-    print("1.) Derv Test Theo\n2.) MVT\n3.) Linearization\n4.)Optimization\nRelated Rates")
+    print("1.) Derv Test Theo\n2.) MVT\n3.) Linearization\n4.)Optimization\n5.)Related Rates")
     choce = int(input("Choose:"))
     if choce == 1:
         print("1.)Find f'(x)")
@@ -91,3 +91,92 @@ while cont:
         print("    Concave DOWN = Overestimate")
         input("")
         clear()
+
+    elif choce == 4:
+        print("OPTIMIZATION")
+
+        print("1.) Draw a diagram and label variables")
+        input("")
+
+        print("2.) Identify what to maximize/minimize")
+        input("")
+
+        print("3.) Write the OBJECTIVE equation")
+        print("    Equation to maximize/minimize")
+        input("")
+
+        print("4.) Write the CONSTRAINT equation")
+        print("    Given restrictions or fixed values")
+        input("")
+
+        print("5.) Solve constraint for one variable")
+        input("")
+
+        print("6.) Substitute into objective equation")
+        print("    Objective must have ONE variable")
+        input("")
+
+        print("7.) Determine the valid domain")
+        input("")
+
+        print("8.) Find f'(x)")
+        input("")
+
+        print("9.) Solve f'(x)=0 or DNE")
+        print("    Find valid critical numbers")
+        input("")
+
+        print("10.) Verify MAX/MIN")
+        print("     Use sign chart or f''(x) test")
+        print("     Consider endpoints and limits")
+        input("")
+
+        print("11.) Plug x back into equations")
+        print("     Find remaining unknown values")
+        input("")
+
+        print("12.) Answer question with correct units")
+        input("")
+        clear()
+        
+    elif choce == 5:
+        print("RELATED RATES")
+
+        print("1.) Draw a diagram and label variables")
+        input("")
+
+        print("2.) Identify known values and rates")
+        print("    Increasing = Positive rate")
+        print("    Decreasing = Negative rate")
+        input("")
+
+        print("3.) Identify the unknown rate")
+        print("    Example: dV/dt, dr/dt, dx/dt")
+        input("")
+
+        print("4.) Write the starting equation")
+        print("    Relate known and unknown variables")
+        input("")
+
+        print("5.) Eliminate unnecessary variables")
+        print("    Use substitution if necessary")
+        input("")
+
+        print("6.) Differentiate with respect to t")
+        print("    Use implicit differentiation")
+        print("    Include dx/dt, dy/dt, etc.")
+        input("")
+
+        print("7.) Substitute known values and rates")
+        print("    ONLY AFTER DIFFERENTIATING")
+        input("")
+
+        print("8.) Isolate and solve for unknown rate")
+        input("")
+
+        print("9.) Answer with correct sign and units")
+        input("")
+        clear()
+
+    else:
+        cont = False
