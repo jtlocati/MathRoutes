@@ -9,7 +9,7 @@ def FillSpace(type="BIG"):
     
 cont = True
 while cont:
-    choice = int(input(("1.)Calc Function Rules\n2.)Binomal ID\n3.)Normal Distro\n4.)Binomal Prob Form")))
+    choice = int(input(("1.)Calc Function Rules\n2.)Binomal ID\n3.)Normal Distro\n4.)Binomal Prob Form\n5.)Equastions")))
     if choice == 1:
         print("NormCdf(Lower, upper, mean, std)\n What poprtion of people fall below or above 'x'")
         input()
@@ -44,3 +44,14 @@ while cont:
         print("P(X=3)=(T/X)p^x(1-p)^n-x")
         input()
         print("X=Sucesses\nT=Trials\np=percentage")
+    elif choice == 5:
+        print("Random Variables")
+        input()
+        print("mean\nsum(x*prob(x))")
+        input()
+        print("Standard Dev\nsqrt(sum(x-mean)**2 * Prob(x))")
+        input()
+        print("Binomal")
+        print("mean\nN*prob")
+        input()
+        print("STD\nsqrt(n*prob*(1-p))")
