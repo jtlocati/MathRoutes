@@ -23,3 +23,12 @@ while cont:
         print("BinomCdf(Trials, Prob, Cutoff num)\n finds the % times sucessful somthing will be up to that cutoff number")
         input()
         FillSpace()
+    elif choice == 2:
+        print("B - Binary")
+        input()
+        print("I - Independent")
+        input()
+        print("N - Fixed Number of Trials")
+        input()
+        print("S - Same Probability")
+        
