@@ -32,7 +32,7 @@ while CONT == True:
         input("")
         print("6.)Set f''(x)=0 (INFLECTION POINTS)")
         input("")
-        print("7.)Make f''(x) Sign Chart (DETERMINE CONCAVITY)")
+        print("7.)Make f''(x) Sign Chart (f''(x) => f''(x)) (DETERMINE CONCAVITY)")
         input("")
         print("8.)ID Where f''(x) changes signs (FIND INFLECTION POINTS)")
         input("")
