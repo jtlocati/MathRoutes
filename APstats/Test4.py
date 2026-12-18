@@ -55,3 +55,7 @@ while cont:
         print("mean\nN*prob")
         input()
         print("STD\nsqrt(n*prob*(1-p))")
+        input()
+        print("(x1-x2)/(z1-z2)")
+        input()
+        print("mean\nx-z*std")
