@@ -40,4 +40,7 @@ while cont:
         input()
         print("mean +- 3std => 99.7")
         input("")
-        
+    elif choice ==4:
+        print("P(X=3)=(T/X)p^x(1-p)^n-x")
+        input()
+        print("X=Sucesses\nT=Trials\np=percentage")
