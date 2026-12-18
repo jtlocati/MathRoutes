@@ -9,13 +9,14 @@ def FillSpace(type="BIG"):
     
 cont = True
 while cont:
-    choice = int(input(("1.)Calc Function Rules\n2.)Binomal ID\n3.)Normal Distro\n")))
+    choice = int(input(("1.)Calc Function Rules\n2.)Binomal ID\n3.)Normal Distro\n4.)Binomal Prob Form")))
     if choice == 1:
         print("NormCdf(Lower, upper, mean, std)\n What poprtion of people fall below or above 'x'")
         input()
         FillSpace("SMALL")
         print("Invnorm(perc, mean, sdt)\n What value marks this percentile")
         input()
+        print("Invnorm(prob, 0, 1)\n gives z-score")
         FillSpace("SMALL")
         print("BinomPdf(Trials, Prob, #sucess)\n The % times somthing will be sucessful")
         input
@@ -31,4 +32,12 @@ while cont:
         print("N - Fixed Number of Trials")
         input()
         print("S - Same Probability")
+    elif choice == 3:
+        print("Empyrical - Norm Test")
+        print("mean +- std => 68%")
+        input()
+        print("mean +- 2std => 95%")
+        input()
+        print("mean +- 3std => 99.7")
+        input("")
         
