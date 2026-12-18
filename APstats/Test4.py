@@ -44,6 +44,8 @@ while cont:
         print("P(X=3)=(T/X)p^x(1-p)^n-x")
         input()
         print("X=Sucesses\nT=Trials\np=percentage")
+        input()
+        print("(t/x) = T!/x!(T-x)!\nmath=>prob=>nCr\ntCx")
     elif choice == 5:
         print("Random Variables")
         input()
@@ -59,3 +61,5 @@ while cont:
         print("(x1-x2)/(z1-z2)")
         input()
         print("mean\nx-z*std")
+        input()
+        print("Expected Value\n np")
